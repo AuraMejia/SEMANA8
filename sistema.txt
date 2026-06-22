@@ -1,0 +1,51 @@
+> whoami
+uname : El término 'uname' no se reconoce como nombre de un cmdlet, función, archivo de script o programa ejecutable. 
+Compruebe si escribió correctamente el nombre o, si incluyó una ruta de acceso, compruebe que dicha ruta es correcta e          
+inténtelo de nuevo.                                                                                                             
+En línea: 1 Carácter: 1                                                                                                         
++ uname -a                                                                                                                      
++ ~~~~~
+    + CategoryInfo          : ObjectNotFound: (uname:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+desktop-h77fpqm\usuario
+
+imary                                               : True
+OsProductType                                           : WorkStation
+OsRegisteredUser                                        : Usuario de Windows
+OsSerialNumber                                          : 00330-80000-00000-AA954
+OsServicePackMajorVersion                               : 0
+OsServicePackMinorVersion                               : 0
+OsStatus                                                : OK
+OsSuites                                                : {TerminalServices, TerminalServicesSingleSession}
+OsServerLevel                                           : 
+KeyboardLayout                                          : es-MX
+TimeZone                                                : (UTC-05:00) Bogotá, Lima, Quito, Rio Branco
+LogonServer                                             : \\DESKTOP-H77FPQM
+PowerPlatformRole                                       : Desktop
+HyperVisorPresent                                       : False
+HyperVRequirementDataExecutionPreventionAvailable       : True
+HyperVRequirementSecondLevelAddressTranslation          : True
+HyperVRequirementVMMonitorModeExtensions                : True
+DeviceGuardSmartStatus                                  : Off
+DeviceGuardRequiredSecurityProperties                   : 
+DeviceGuardAvailableSecurityProperties                  : 
+DeviceGuardSecurityServicesConfigured                   : 
+DeviceGuardSecurityServicesRunning                      : 
+DeviceGuardCodeIntegrityPolicyEnforcementStatus         : 
+DeviceGuardUserModeCodeIntegrityPolicyEnforcementStatus : 
+
+Linux/macOS)
+Muestra información general del sistema operativo: tipo de sistema, versión del kernel, arquitectura y nombre del equipo. Es útil para saber exactamente en qué entorno estás trabajando. En Windows no funciona de forma nativa.
+
+whoami
+Muestra el usuario actual con el que estás ejecutando comandos en el sistema. Es clave para verificar permisos y saber qué cuenta está realizando acciones en el servidor.
+
+
+¿Por qué es útil conocer información del sistema al administrar un servidor?
+
+Conocer la información del sistema permite administrar un servidor de forma segura y eficiente. Ayuda a identificar el sistema operativo, la versión instalada y las capacidades del hardware, lo cual es esencial para instalar software compatible y evitar errores.
+
+Además, saber con qué usuario se ejecutan los procesos permite controlar permisos y prevenir accesos no autorizados. Esto mejora la seguridad operativa y reduce riesgos de fallos o configuraciones incorrectas.
+
+Finalmente, esta información facilita el diagnóstico de problemas, el monitoreo del rendimiento y la toma de decisiones técnicas más precisas para mantener el servidor estable.

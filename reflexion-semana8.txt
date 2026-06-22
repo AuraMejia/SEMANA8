@@ -1,0 +1,5 @@
+La seguridad digital es importante porque protege la información y el funcionamiento de las plataformas tecnológicas utilizadas por comunidades o procesos participativos. Estas plataformas suelen manejar datos sensibles, como reportes ciudadanos, credenciales de acceso o información de gestión, por lo que una falla de seguridad puede generar filtraciones, manipulación de datos o pérdida de confianza.
+
+Además, la seguridad digital permite prevenir ataques, accesos no autorizados y fraudes que podrían afectar la integridad del sistema y la participación de los usuarios. Cuando una plataforma es segura, los usuarios se sienten más confiados para interactuar, reportar problemas y compartir información de manera responsable.
+
+Finalmente, garantiza la continuidad del servicio, evitando interrupciones que puedan afectar procesos comunitarios importantes. En conjunto, la seguridad digital fortalece la transparencia, la confiabilidad y la estabilidad de los sistemas participativos.

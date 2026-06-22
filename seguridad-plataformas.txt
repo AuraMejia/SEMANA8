@@ -1,0 +1,5 @@
+No exponer datos personales: Evitar publicar o compartir información sensible como documentos de identidad, direcciones o teléfonos sin necesidad.
+Proteger credenciales de acceso: Usar contraseñas seguras, únicas y almacenarlas de forma cifrada, evitando compartir usuarios o claves entre personas.
+Usar conexiones seguras (HTTPS): Garantizar que la comunicación entre usuarios y el servidor esté cifrada para evitar interceptación de datos.
+Registrar accesos y actividades (logs): Mantener un historial de acciones para detectar comportamientos sospechosos y facilitar auditorías.
+Limitar el acceso según roles: Asignar permisos específicos a cada usuario para que solo accedan a la información y funciones necesarias según su función.
